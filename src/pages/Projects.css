@@ -1,0 +1,37 @@
+.projects {
+  max-width: 1100px;
+  margin: auto;
+  padding: 40px 20px;
+}
+
+.projects h1 {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+/* 🔥 GRID FIX */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr); /* 2 columns */
+  gap: 20px;
+}
+
+.project-card {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.project-card a {
+  display: inline-block;
+  margin-top: 10px;
+  color: #667eea;
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}
